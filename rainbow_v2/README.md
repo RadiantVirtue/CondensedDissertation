@@ -1,0 +1,2 @@
+Rainbow v2
+Some values from the original Rainbow v2 run were lost and regenerated in a shorter run of 500 episodes. The regenerated values differed from the original values but remained within acceptable bounds. The condensed version of the paper therefore retained the original values.

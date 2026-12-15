@@ -1,0 +1,16 @@
+# Versions below are those installed when this repository was assembled (Python 3.9.13);
+# `python -m pytest tests` passes with them. Looser pins may also work but are untested.
+numpy==1.26.4
+scipy==1.13.1
+matplotlib==3.9.4
+scikit-learn==1.6.1
+torch==2.5.1
+gymnasium==1.1.1
+gym==0.23.1
+crafter==1.8.3
+stable-baselines3==2.7.1
+tyro==1.0.5
+umap-learn==0.5.11
+hdbscan==0.8.41
+tqdm==4.67.1
+pytest==8.4.2

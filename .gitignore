@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+# Model checkpoints are not distributed with this repository
+*.pt
+*.pkl
+*.npz
+
+rainbow_v2/seed_*/checkpoints/
