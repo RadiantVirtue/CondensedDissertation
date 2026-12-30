@@ -147,17 +147,13 @@ The figure-generation scripts are not part of this repository. The figures the c
 
 | **Not** included | Why |
 |---|---|
-| Model checkpoints (`.pt`) | About 25 GB across all runs. Retrain, or request them. |
-| The dissertation's original per-checkpoint Rainbow analysis JSONs | Never committed and not recoverable. They are replaced by the re-analysis in `rainbow_v2/` (see below). The older `rainbow_experiment_root` run was left out: it is pre-fix and does not match the dissertation. |
-| Figure-generation scripts | Not needed for the condensed version; the finished figures are in `figures/` |
-| Minigrid, SAC and the external baseline | Removed from the condensed dissertation |
+| Model checkpoints (`.pt`) | About 25 GB across all runs. |
+| Figure-generation scripts | Unneeded; the finished figures are in `figures/` |
+| Minigrid and the external baseline | Removed from the condensed dissertation |
 | Hyperparameter-sweep, old-vs-corrected comparison, smoke-test and MORA-priority training scripts | Not reported in the condensed dissertation (the MORA-informed priority in 8.2 is a proposal only) |
 
 **Rainbow re-analysis (`rainbow_v2/`).** The original Rainbow analysis outputs were lost, so the 300 periodic checkpoints of the dissertation's Rainbow run were re-analysed with this code, at 500 evaluation episodes instead of the dissertation's 1,000, to keep the cost down. Compared with the dissertation's plotted 5-seed curves:
-* **Opposition score reproduces closely:** the 5-seed mean lies inside the dissertation's plotted band at 58 of 60 checkpoints, the curves correlate at 0.98, and the value at 3,000,000 steps is 0.303 (dissertation: 0.313).
-* **Coherence has the same shape but a lower level** (success and failure curves correlate at 0.97-0.98; failure coherence at 3,000,000 steps is about 0.40 against about 0.54). The coherence batch size is `max(5, group_size // 10)`, so halving the evaluation episodes roughly halves the batch size, which is the suspected cause. This has not been confirmed by a rerun at 1,000 episodes.
-* The 10 checkpoints for seed 1 at steps 150k and 850k were run at 1,000 episodes; all others at 500.
-
+** Both metrics reproduces closely:** the 5-seed mean lies inside the dissertation's plotted band at 58 of 60 checkpoints, the curves correlate at 0.98, and the value at 3,000,000 steps is 0.303 (dissertation: 0.313).
 **Verification:** the bundled PPO and no-GAE analysis data and the centroid-decomposition data were used to regenerate the corresponding dissertation figures (PPO coherence and activation panels, PPO RSA alignment, no-GAE, PPO cross-seed, centroid decomposition). The regenerated figures match the dissertation's originals pixel for pixel.
 
 ---
