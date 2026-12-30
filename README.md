@@ -153,7 +153,7 @@ The figure-generation scripts are not part of this repository. The figures the c
 | Hyperparameter-sweep, old-vs-corrected comparison, smoke-test and MORA-priority training scripts | Not reported in the condensed dissertation (the MORA-informed priority in 8.2 is a proposal only) |
 
 **Rainbow re-analysis (`rainbow_v2/`).** The original Rainbow analysis outputs were lost, so the 300 periodic checkpoints of the dissertation's Rainbow run were re-analysed with this code, at 500 evaluation episodes instead of the dissertation's 1,000, to keep the cost down. Compared with the dissertation's plotted 5-seed curves:
-** Both metrics reproduces closely:** the 5-seed mean lies inside the dissertation's plotted band at 58 of 60 checkpoints, the curves correlate at 0.98, and the value at 3,000,000 steps is 0.303 (dissertation: 0.313).
+**Both metrics reproduces closely:** the 5-seed mean lies inside the dissertation's plotted band at 58 of 60 checkpoints, the curves correlate at 0.98, and the value at 3,000,000 steps is 0.303 (dissertation: 0.313).
 **Verification:** the bundled PPO and no-GAE analysis data and the centroid-decomposition data were used to regenerate the corresponding dissertation figures (PPO coherence and activation panels, PPO RSA alignment, no-GAE, PPO cross-seed, centroid decomposition). The regenerated figures match the dissertation's originals pixel for pixel.
 
 ---
